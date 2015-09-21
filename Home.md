@@ -5,3 +5,7 @@ Here's some websites that might be of interest for Django that want to contribut
 
 * http://www.volunteermatch.org
 * http://codebuddies.org
+* ...
+
+Please help extend this. 
+Who wants to write a synopsis / review of (some of) these sites?
